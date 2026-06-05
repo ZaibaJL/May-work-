@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrintLab - Конструктор футболок</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f0f0f;
+color: white;
+}
+
+/* HEADER */
+header {
+display: flex;
+justify-content: space-between;
+padding: 20px 60px;
+background: #111;
+align-items: center;
+}
+
+.logo {
+font-size: 22px;
+font-weight: bold;
+color: #00ffcc;
+}
+
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+}
+
+/* HERO */
+.hero {
+height: 90vh;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 60px;
+}
+
+.hero-text h1 {
+font-size: 50px;
+margin-bottom: 10px;
+}
+
+.hero-text p {
+color: #aaa;
+font-size: 18px;
+}
+
+.btn {
+margin-top: 20px;
+padding: 12px 25px;
+background: #00ffcc;
+border: none;
+cursor: pointer;
+font-weight: bold;
+}
+
+/* MOCK TSHIRT */
+.tshirt {
+width: 300px;
+height: 400px;
+background: #222;
+border-radius: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #666;
+}
+
+/* SECTIONS */
+section {
+padding: 80px 60px;
+}
+
+.section-title {
+font-size: 32px;
+margin-bottom: 30px;
+}
+
+/* STEPS */
+.steps {
+display: flex;
+gap: 20px;
+}
+
+.step {
+flex: 1;
+background: #1a1a1a;
+padding: 20px;
+border-radius: 10px;
+}
+
+/* PRODUCTS */
+.grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.card {
+background: #1a1a1a;
+padding: 20px;
+border-radius: 10px;
+height: 200px;
+}
+
+/* FOOTER */
+footer {
+background: #111;
+padding: 40px;
+text-align: center;
+color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">PrintLab</div>
+<nav>
+<a href="#">Конструктор</a>
+<a href="#">Дизайны</a>
+<a href="#">Отзывы</a>
+<a href="#">Контакты</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Создай свою футболку</h1>
+<p>Дизайн, который отражает тебя. За 2 минуты.</p>
+<button class="btn">Начать создание</button>
+</div>
+
+<div class="tshirt">
+3D PREVIEW
+</div>
+</section>
+
+<section>
+<div class="section-title">Как это работает</div>
+<div class="steps">
+<div class="step">1. Выбери футболку</div>
+<div class="step">2. Добавь дизайн</div>
+<div class="step">3. Закажи печать</div>
+</div>
+</section>
+
+<section>
+<div class="section-title">Популярные дизайны</div>
+<div class="grid">
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+</div>
+</section>
+
+<section>
+<div class="section-title">Почему мы</div>
+<p>Быстрая печать • Качественные материалы • Уникальные дизайны</p>
+</section>
+
+<footer>
+© 2026 PrintLab. Все права защищены.
+</footer>
+
+</body>
+</html>
